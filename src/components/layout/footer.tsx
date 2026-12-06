@@ -199,7 +199,7 @@ export default function Footer() {
                         aria-label="Developer Portfolio - Sonu"
                     >
                         <AiOutlineCode size={16} aria-hidden="true" />
-                        Coded by Sonu
+                        Developed by Sonu
                     </a>
                 </div>
             </div>

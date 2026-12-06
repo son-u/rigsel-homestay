@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { siteConfig } from "@/lib/site";
 
 
 export const metadata: Metadata = {
@@ -87,17 +88,17 @@ export default function PrivacyPolicyPage() {
                                 <p className="text-foreground/70 leading-relaxed">
                                     If you have any questions about this Privacy Policy, please reach out to us at{" "}
                                     <a
-                                        href="mailto:rigselhomestay@gmail.com"
+                                        href={`mailto:${siteConfig.contact.email}`}
                                         className="text-primary font-medium hover:underline"
                                     >
-                                        rigselhomestay@gmail.com
+                                        {siteConfig.contact.email}
                                     </a>{" "}
                                     or call us on{" "}
                                     <a
-                                        href="tel:+919830649862"
+                                        href={`tel:+91${siteConfig.contact.primary}`}
                                         className="text-primary font-medium hover:underline"
                                     >
-                                        +91 98306 49862
+                                        +91 {siteConfig.contact.primary.slice(0, 5)} {siteConfig.contact.primary.slice(5)}
                                     </a>
                                     .
                                 </p>
